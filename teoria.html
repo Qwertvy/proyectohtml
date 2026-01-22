@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BOA studios</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      rel="stylesheet"
+      href="https://unpkg.com/@flaticon/flaticon-uicons/css/all/all.css"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Alan+Sans:wght@300..900&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body class="hidden">
+    <div id="centrado">
+      <div class="loader"></div>
+    </div>
+    <header>
+      <div class="logo">
+        <img src="BOAISOLOGOTIPO.png" alt="Logo BOA Academy" />
+      </div>
+      <nav>
+        <a href="index.html"><i class="fi fi-rr-home"></i>Inicio</a>
+        <a href="teoria.html"><i class="fi fi-rr-document"></i>Teoría</a>
+        <a href="recursos.html"><i class="fi fi-rr-globe"></i>Recursos</a>
+        <a href="QUIZ.html"><i class="fi fi-rr-apps"></i>Quiz</a>
+        <a href="contacto.html"><i class="fi fi-rr-user"></i>Desarrolladores</a>
+      </nav>
+    </header>
+    <h1>Teoría de Desarrollo Web: HTML</h1>
+
+    <section class="teoria-section">
+      <button class="arrow left" onclick="mover(-1)">‹</button>
+
+      <div class="slider-mask">
+        <div class="slider" id="slider">
+          <div class="curso8">
+            <img
+              src="head.png"
+            />
+            <div class="curso-content">
+              <h2>Para empezar</h2>
+              <p>Aprende qué es HTML y cómo funciona la web.</p>
+              <a href="paraempezar.html">Empezar a aprender</a>
+            </div>
+          </div>
+
+          <div class="curso8">
+            <img
+              src="head2.png"
+            />
+            <div class="curso-content">
+              <h2>Head</h2>
+              <p>Meta, title, enlaces y configuración del documento.</p>
+              <a href="head.html">Empezar a aprender</a>
+            </div>
+          </div>
+
+          <div class="curso8">
+            <img
+              src="body.png"
+            />
+            <div class="curso-content">
+              <h2>Body</h2>
+              <p>Contenido visible: títulos, párrafos, imágenes.</p>
+              <a href="body.html">Empezar a aprender</a>
+            </div>
+          </div>
+
+          <div class="curso8">
+            <img
+              src="etiquetasBody.png"
+            />
+            <div class="curso-content">
+              <h2>Etiquetas de Body</h2>
+              <p>Aprende Multiple etiquetas que sirviran para el desarrollo de tu Body.</p>
+              <a href="etiquetasbody.html">Empezar a aprender</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <button class="arrow right" onclick="mover(1)">›</button>
+    </section>
+
+    <script>
+      const slider = document.getElementById("slider");
+      const total = slider.children.length;
+      let index = 0;
+
+      function mover(dir) {
+        index += dir;
+        if (index < 0) index = 0;
+        if (index >= total) index = total - 1;
+        slider.style.transform = `translateX(-${index * 100}%)`;
+      }
+    </script>
+    <footer>
+      <p
+        style="
+          color: white;
+          text-align: center;
+          padding-top: 40px;
+          font-family: Alan Sans;
+        "
+      >
+        © 2025 BOA Studios — Todos los derechos reservados
+      </p>
+    </footer>
+    <script src="https://code.jquery.com/jquery-4.0.0.js"></script>
+    <script src="logica.js"></script>
+  </body>
+</html>
